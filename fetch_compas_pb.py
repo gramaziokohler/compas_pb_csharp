@@ -12,9 +12,9 @@ from pathlib import Path
 import os
 
 
-compas_pb_version = "1.2.0"
+compas_pb_version = "1.3.0"
 csharp_generator_version = "31.1"
-csharp_asset_sha256 = "29c23d820c8f1d1a7a384dc55de2544a5c3c8c170714c74afe585924f55ad4db"
+csharp_asset_sha256 = "7405c1e4abb36fbfa49fe2d9eeea6ff520fe22d992b9740f17a5f7e1f17c26ba"
 repo_url = "https://github.com/compas-dev/compas_pb"
 
 
