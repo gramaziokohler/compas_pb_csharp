@@ -754,6 +754,90 @@
             flat x,y,z triplets
             </summary>
         </member>
+        <member name="T:CompasPb.Data.GaussianSplatsData">
+             <summary>
+            * Gaussian splats as arrays, read back without loss. For the compact, lossy SPZ form see SpzData. 
+             </summary>
+        </member>
+        <member name="F:CompasPb.Data.GaussianSplatsData.GuidFieldNumber">
+            <summary>Field number for the "guid" field.</summary>
+        </member>
+        <member name="F:CompasPb.Data.GaussianSplatsData.NameFieldNumber">
+            <summary>Field number for the "name" field.</summary>
+        </member>
+        <member name="F:CompasPb.Data.GaussianSplatsData.DegreeFieldNumber">
+            <summary>Field number for the "degree" field.</summary>
+        </member>
+        <member name="P:CompasPb.Data.GaussianSplatsData.Degree">
+            <summary>
+            degree of the spherical harmonics, 0 to 4
+            </summary>
+        </member>
+        <member name="F:CompasPb.Data.GaussianSplatsData.AntialiasedFieldNumber">
+            <summary>Field number for the "antialiased" field.</summary>
+        </member>
+        <member name="F:CompasPb.Data.GaussianSplatsData.PositionsFieldNumber">
+            <summary>Field number for the "positions" field.</summary>
+        </member>
+        <member name="P:CompasPb.Data.GaussianSplatsData.Positions">
+            <summary>
+            flat x, y, z per splat
+            </summary>
+        </member>
+        <member name="F:CompasPb.Data.GaussianSplatsData.ScalesFieldNumber">
+            <summary>Field number for the "scales" field.</summary>
+        </member>
+        <member name="P:CompasPb.Data.GaussianSplatsData.Scales">
+            <summary>
+            flat, 3 per splat: standard deviations along the local axes
+            </summary>
+        </member>
+        <member name="F:CompasPb.Data.GaussianSplatsData.RotationsFieldNumber">
+            <summary>Field number for the "rotations" field.</summary>
+        </member>
+        <member name="P:CompasPb.Data.GaussianSplatsData.Rotations">
+            <summary>
+            flat, 4 per splat: unit quaternions w, x, y, z
+            </summary>
+        </member>
+        <member name="F:CompasPb.Data.GaussianSplatsData.OpacitiesFieldNumber">
+            <summary>Field number for the "opacities" field.</summary>
+        </member>
+        <member name="P:CompasPb.Data.GaussianSplatsData.Opacities">
+            <summary>
+            1 per splat, between 0 and 1
+            </summary>
+        </member>
+        <member name="F:CompasPb.Data.GaussianSplatsData.ShFieldNumber">
+            <summary>Field number for the "sh" field.</summary>
+        </member>
+        <member name="P:CompasPb.Data.GaussianSplatsData.Sh">
+            <summary>
+            flat, (degree + 1)^2 coefficients per splat with r, g, b innermost
+            </summary>
+        </member>
+        <member name="T:CompasPb.Data.SpzData">
+             <summary>
+            * Gaussian splats as a complete SPZ file (https://github.com/nianticlabs/spz), carried unchanged.
+              SPZ is about five times smaller than GaussianSplatsData and renderers such as Spark and
+              three.js load it directly, but it quantizes every attribute and limits positions to
+              24-bit fixed-point numbers. 
+             </summary>
+        </member>
+        <member name="F:CompasPb.Data.SpzData.GuidFieldNumber">
+            <summary>Field number for the "guid" field.</summary>
+        </member>
+        <member name="F:CompasPb.Data.SpzData.NameFieldNumber">
+            <summary>Field number for the "name" field.</summary>
+        </member>
+        <member name="F:CompasPb.Data.SpzData.DataFieldNumber">
+            <summary>Field number for the "data" field.</summary>
+        </member>
+        <member name="P:CompasPb.Data.SpzData.Data">
+            <summary>
+            gzip-compressed (versions 2 and 3) or Zstandard-compressed (version 4)
+            </summary>
+        </member>
         <member name="F:CompasPb.Data.TransformationData.GuidFieldNumber">
             <summary>Field number for the "guid" field.</summary>
         </member>
