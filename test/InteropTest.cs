@@ -41,10 +41,10 @@ public class InteropTest
     }
 
     [Fact]
-    public void CSharpPayload_MatchesBytesProducedByPythonCompasPb12()
+    public void CSharpPayload_MatchesBytesProducedByPythonCompasPb13()
     {
         const string pythonPayload =
-            "Cig6JgoCICoKCSkAAAAAAAAIQAoPEg0aC2Jhc2U2NDpBUDg9CgQSAggAEgUxLjIuMA==";
+            "Cig6JgoCICoKCSkAAAAAAAAIQAoPEg0aC2Jhc2U2NDpBUDg9CgQSAggAEgUxLjMuMA==";
         var input = new List<object?> { 42, 3.0, new byte[] { 0, 255 }, null };
 
         var csharpPayload = Serializer.PackAsBytes(Serializer.PackAsAnyData(input));
