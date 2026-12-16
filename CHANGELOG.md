@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.0](https://github.com/gramaziokohler/compas_pb_csharp/compare/v1.0.0...v1.1.0) (2026-12-16)
+
+
+### Features
+
+* generate from compas_pb 1.3.0 for COMPAS 3, with Gaussian splats ([fe9bd16](https://github.com/gramaziokohler/compas_pb_csharp/commit/fe9bd1670135894aa045de1ffe0cdd3538a3cef0))
+* generate from compas_pb 1.3.0, with Gaussian splats ([cb86fb4](https://github.com/gramaziokohler/compas_pb_csharp/commit/cb86fb45b6e0866cef4e12f2c89909100098e3d5))
+
 ## [1.0.0](https://github.com/gramaziokohler/compas_pb_csharp/compare/v0.1.0...v1.0.0) (2026-08-31)
 
 
